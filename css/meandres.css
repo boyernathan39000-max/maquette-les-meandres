@@ -65,6 +65,10 @@ sup{font-size:.58em;line-height:0;vertical-align:super}
 .lm-hero .hero__titre>span,.lm-hero__sous>span{display:block;white-space:nowrap}
 .lm-hero__sous{margin:0;font-size:1.2rem;line-height:1.5;text-align:left;text-shadow:0 1px 8px rgba(20,20,32,.6)}
 .lm-hero .btn{margin-top:8px}
+.lm-hero__boutons{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center}
+.lm-hero__boutons .btn{margin-top:8px}
+.lm-hero .lm-btn-clair{border-color:#fff;color:#fff;background:rgba(255,255,255,.08)}
+.lm-hero .lm-btn-clair:hover,.lm-hero .lm-btn-clair:focus-visible{background:#fff;border-color:#fff;color:var(--lm-ombre)}
 .lm-hero-avis{display:grid;gap:4px;background:none;color:#fff;text-shadow:0 1px 4px rgba(20,20,32,.8)}
 .lm-hero-avis p{margin:0;white-space:nowrap}
 .lm-hero-avis__l1{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem}

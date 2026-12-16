@@ -281,3 +281,11 @@ sup{font-size:.58em;line-height:0;vertical-align:super}
   .barre-resa .btn{width:100%;justify-content:center}
   body:has(.barre-resa){padding-bottom:72px}
 }
+
+.lm-hote-bande{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap;margin-top:44px;padding:22px 32px;border-radius:18px;background:var(--lm-ombre);color:#fff}
+.lm-hote-bande__nom{margin:0 0 10px;font-family:var(--f-titre);font-size:1.35rem;line-height:1.2}
+.lm-hote-bande__liste{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0;padding:0;list-style:none}
+.lm-hote-bande__liste li{padding:5px 14px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:.95rem;white-space:nowrap}
+.lm-hote-bande__bouton{cursor:pointer}
+.lm-hote-bande .btn--primaire:hover,.lm-hote-bande .btn--primaire:focus-visible{background:#fff;color:var(--lm-ombre)}
+@media (max-width:640px){.lm-hote-bande{padding:20px;margin-top:32px}.lm-hote-bande__bouton{width:100%;justify-content:center;text-align:center}}
